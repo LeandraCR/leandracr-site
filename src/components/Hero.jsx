@@ -9,7 +9,7 @@ const Hero = () => {
         {/* Lado do Texto */}
         <div className="md:w-1/2 text-center md:text-left">
           <h1 className="text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-6">
-            DESENHANDO EXPERIÊNCIAS ÚNICAS<br />QUE CONECTAM USUÁRIOS E MARCAS
+            DESENHANDO EXPERIÊNCIAS ÚNICAS<br />QUE CONECTAM USUÁRIOS E 
             <span className="text-[#9100fe]">.</span>
           </h1>
           <p className="text-lg text-gray-300 mb-8 max-w-xl mx-auto md:mx-0">

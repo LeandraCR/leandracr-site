@@ -46,6 +46,13 @@ const webDesignProjects = [
     url: 'https://www.dmconfeitariaoficial.com/', 
     isPdf: false 
   },
+  {
+    image: `${import.meta.env.BASE_URL}imagens/efit.png`, 
+    title: 'Agenda Online – Efit Nutrição',
+    description: 'Sistema com agenda online integrada, desenvolvido para tornar o agendamento de consultas mais simples e eficiente.',
+    url: 'https://www.efitlisboa.com.br/', 
+    isPdf: false 
+  },
 ];
 
 // --- Componente do Card ---
